@@ -1,28 +1,28 @@
 class LineLx < Formula
   desc "Put your company's agent plugins on this machine"
   homepage "https://github.com/moqa-studio/line-lx-cli"
-  version "0.4.2"
+  version "0.4.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/moqa-studio/line-lx-cli/releases/download/v0.4.2/line-lx_0.4.2_darwin_arm64.tar.gz"
-      sha256 "1f51d5f90e0f07a28b4aef15e5e5a07b361dc69ccf1f2f87995caaef21de6b04"
+      url "https://github.com/moqa-studio/line-lx-cli/releases/download/v0.4.3/line-lx_0.4.3_darwin_arm64.tar.gz"
+      sha256 "f30c6d536952bbaa79e5378ded66f7a4e36ed726aeae5071dea811fe2bca1396"
     end
     on_intel do
-      url "https://github.com/moqa-studio/line-lx-cli/releases/download/v0.4.2/line-lx_0.4.2_darwin_amd64.tar.gz"
-      sha256 "7c9853f1aeada6bb094476b1c7273d544e74c41f0250f5d887ba7dc55a29ad77"
+      url "https://github.com/moqa-studio/line-lx-cli/releases/download/v0.4.3/line-lx_0.4.3_darwin_amd64.tar.gz"
+      sha256 "bc20ce0d65b87eeae535f99edd602118535edf309e0971d297fa6af01fb9a0eb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/moqa-studio/line-lx-cli/releases/download/v0.4.2/line-lx_0.4.2_linux_arm64.tar.gz"
-      sha256 "fca3501b302b77c5c3c79c79016b5304bf506b066ef855b317c87865d9994b41"
+      url "https://github.com/moqa-studio/line-lx-cli/releases/download/v0.4.3/line-lx_0.4.3_linux_arm64.tar.gz"
+      sha256 "16ee3dcd808288ff8e653879bccf6c9fd2d80a68004f7eafdde954ba6fe65e51"
     end
     on_intel do
-      url "https://github.com/moqa-studio/line-lx-cli/releases/download/v0.4.2/line-lx_0.4.2_linux_amd64.tar.gz"
-      sha256 "8024c215e9d64e15f43c4083d8e6aac6f86e49e17f9678ef225dfe611fd899e6"
+      url "https://github.com/moqa-studio/line-lx-cli/releases/download/v0.4.3/line-lx_0.4.3_linux_amd64.tar.gz"
+      sha256 "ca94962372b5779a89023f686773301b90753b4e5f50bdc7aec4cbafe9e63e2d"
     end
   end
 
